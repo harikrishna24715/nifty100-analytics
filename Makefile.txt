@@ -1,0 +1,11 @@
+load:
+	python src/etl/loader.py
+
+test:
+	pytest tests/
+
+report:
+	jupyter notebook
+
+clean:
+	rmdir /s /q __pycache__
